@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #b28daf;
+    padding: 20px;
+  }
+  
+  .card {
+    background: #d6a2ef;
+    padding: 30px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+  
+  h2 { color: #333; }
+  #answer { display: none; color: #007bff; margin-top: 10px; }
+  
+  button {
+    margin: 5px;
+    padding: 10px 20px;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover { background: #0056b3; }
+  

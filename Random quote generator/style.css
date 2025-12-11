@@ -1,0 +1,39 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: rgb(141, 178, 201);
+    text-align: center;
+    padding: 40px;
+  }
+  
+  .quote-box {
+    background: #8abec1;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 50px auto;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  }
+  
+  #quote {
+    font-size: 1.4em;
+    color: #333;
+  }
+  
+  #author {
+    margin-top: 10px;
+    font-style: italic;
+    color: #555;
+  }
+  
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  button:hover { background: #1f7e34; }
+  

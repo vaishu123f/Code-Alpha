@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fitness Tracker App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Fitness Tracker</h1>
+    <p>Log workouts, steps, and calories — data saved locally.</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Add Activity</h2>
+      <form id="entryForm">
+        <div class="row">
+          <label for="date">Date</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <div class="row">
+          <label for="type">Activity Type</label>
+          <select id="type">
+            <option>Walking</option>
+            <option>Running</option>
+            <option>Cycling</option>
+            <option>Workout</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <label for="duration">Duration (minutes)</label>
+          <input type="number" id="duration" min="0" step="1" required />
+        </div>
+
+        <div class="row">
+          <label for="steps">Steps (optional)</label>
+          <input type="number" id="steps" min="0" step="1" />
+        </div>
+
+        <div class="row">
+          <label for="calories">Calories</label>
+          <input type="number" id="calories" min="0" step="1" required />
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="saveBtn">Add</button>
+          <button type="button" id="clearBtn">Clear All</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="dashboard">
+      <h2>Today's Summary</h2>
+      <div class="summary-cards">
+        <div class="card">
+          <h3 id="todayDuration">0</h3>
+          <p>Minutes</p>
+        </div>
+        <div class="card">
+          <h3 id="todaySteps">0</h3>
+          <p>Steps</p>
+        </div>
+        <div class="card">
+          <h3 id="todayCalories">0</h3>
+          <p>Calories</p>
+        </div>
+      </div>
+
+      <h2>Last 7 Days — Calories</h2>
+      <canvas id="weekChart" width="700" height="220"></canvas>
+
+      <h2>Activity Log</h2>
+      <table id="logTable">
+        <thead>
+          <tr><th>Date</th><th>Type</th><th>Duration (min)</th><th>Steps</th><th>Calories</th><th>Actions</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>Made for CodeAlpha Internship — store: localStorage</footer>
+  <script src="script.js"></script>
+</body>
+</html>
